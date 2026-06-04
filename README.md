@@ -6,6 +6,8 @@ It continuously checks TCP ports on servers, network devices, databases, web ser
 
 PortAlert is designed for small and medium businesses that need simple monitoring without the complexity of enterprise monitoring platforms.
 
+Microsoft teams + Telegram + Email alerts
+
 ## Features
 
 * TCP Port Monitoring
