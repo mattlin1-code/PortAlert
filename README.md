@@ -2,7 +2,7 @@
 
 PortAlert is a lightweight TCP Port Monitoring and Alert Notification tool for Windows and Linux.
 
-It continuously checks TCP ports on servers, network devices, databases, web services, and applications, and sends alert notifications when a service becomes unavailable or is restored.
+It continuously checks TCP ports on servers, network devices, databases, web services, and applications, and sends alert notifications when a service becomes unavailable or is restored. When ports time out, additional 3 PING host response results are included in the alert text (helps identify network vs application issues).
 
 PortAlert is designed for small and medium businesses that need simple monitoring without the complexity of enterprise monitoring platforms.
 
